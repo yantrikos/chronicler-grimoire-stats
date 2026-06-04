@@ -1,0 +1,22 @@
+{
+  "id": "io.chronicler-community.stats",
+  "name": "Chat Stats",
+  "version": "0.1.0",
+  "apiVersion": "^0.1.0",
+  "description": "Counts turns, words, and reply latency across sessions. Adds /stats command and a 'stats' inspector tab.",
+  "author": "Chronicler community",
+  "license": "MIT",
+  "homepage": "https://github.com/yantrikos/chronicler-grimoire-stats",
+  "keywords": ["stats", "telemetry", "session", "observer"],
+  "permissions": {
+    "network": [],
+    "filesystem": "plugin-data-only",
+    "llm": false,
+    "memory": false
+  },
+  "contributes": {
+    "hooks": [{ "point": "afterWrite", "type": "observer" }],
+    "commands": ["stats"],
+    "ui": { "slots": ["inspector:tab"] }
+  }
+}
